@@ -1,0 +1,17 @@
+export const EXAMPLES = [
+  ['Array: one step too far', 'mistakes/bounds-stack.c'],
+  ['Array: insertion sort goes below 0', 'mistakes/bounds-negative.c'],
+  ['Matrix: a row that is not there', 'mistakes/matrix-row.c'],
+  ['Text: no room for the end', 'mistakes/strcpy-overflow.c'],
+  ['Text: the end is missing', 'mistakes/no-terminator.c'],
+  ['scanf without &', 'mistakes/scanf-address.c', '5\n'],
+  ['Linked list: walks off the end', 'mistakes/null-list.c'],
+  ['Linked list: used after free', 'mistakes/use-after-free.c'],
+  ['Function returns a local array', 'mistakes/dangling.c'],
+  ['malloc without sizeof', 'mistakes/bounds-heap.c'],
+  ['Recursion that never stops', 'mistakes/recursion.c'],
+  ['Freed twice', 'mistakes/double-free.c'],
+  ['No mistake: reverse a linked list', 'same/list.c'],
+  ['No mistake: binary search tree', 'same/tree.c'],
+  ['No mistake: bubble sort', 'same/bubble.c'],
+]

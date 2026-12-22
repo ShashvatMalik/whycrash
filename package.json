@@ -1,0 +1,1 @@
+{"name":"whycrash","version":"1.0.0","description":"Runs beginner C in the browser, draws the memory and explains the crash","type":"module","license":"MIT","scripts":{"test":"node --test"}}

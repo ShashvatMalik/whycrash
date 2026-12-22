@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>whycrash</title>
+<meta name="description" content="Paste a C program that crashes. See its memory at the moment it broke, and what to change.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 9h16v14H3zM11 9v14' fill='none' stroke='%231d3461' stroke-width='2.5'/><path d='M21 9l9 14M30 9l-9 14' stroke='%23c4122f' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>whycrash</h1>
+  <p>Paste a C program that crashes. See its memory at the moment it broke, and what to change.</p>
+</header>
+<main>
+  <section class="write" aria-label="Your program">
+    <div class="bar">
+      <label for="example">Example</label>
+      <select id="example"></select>
+      <button id="share" type="button" class="quiet">Copy link</button>
+      <button id="run" type="button" title="Ctrl + Enter">Run</button>
+    </div>
+    <div class="editor">
+      <div id="gutter" aria-hidden="true"></div>
+      <div class="sheet">
+        <div id="marks" aria-hidden="true"></div>
+        <pre id="paint" aria-hidden="true"></pre>
+        <textarea id="code" aria-label="C code" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea>
+      </div>
+    </div>
+    <div class="io">
+      <div>
+        <label for="input">Input, as you would type it</label>
+        <textarea id="input" rows="3" spellcheck="false"></textarea>
+      </div>
+      <div>
+        <h2>Output</h2>
+        <pre id="output" tabindex="0" aria-label="Output"></pre>
+      </div>
+    </div>
+  </section>
+  <section class="see" aria-label="What happened">
+    <div id="verdict" role="status"></div>
+    <div id="steps">
+      <button id="back" type="button" aria-label="One step back">Back</button>
+      <input id="slider" type="range" min="0" value="0" aria-label="Step">
+      <button id="next" type="button" aria-label="One step on">Next</button>
+      <p id="note"></p>
+    </div>
+    <div id="board" role="img" aria-label="Memory"></div>
+  </section>
+</main>
+<footer>
+  <p>Your code stays in this browser. It runs in a small C interpreter written for first-year C: no goto, union or function pointers. <a href="https://github.com/ShashvatMalik/whycrash">Source and tests</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
